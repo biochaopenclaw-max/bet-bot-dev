@@ -1,0 +1,11 @@
+{
+  "port": 3000,
+  "host": "localhost",
+  "routes": [
+    {
+      "path": "/test",
+      "method": "GET",
+      "response": { "status": "Dev server running" }
+    }
+  ]
+}
